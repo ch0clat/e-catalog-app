@@ -1,10 +1,5 @@
-"use client";
-
-import Image from "next/image";
 import Navbar from "@/components/ui/navbar";
 import ItemCard from "@/components/ui/itemCard";
-import coverImage from "../../public/pt_asahimas_chemical_cover.jpg";
-import footer from "@/public/footer.png";
 import "./globals.css";
 
 export default function Home() {
@@ -34,17 +29,12 @@ export default function Home() {
                 easy-to-use catalog.
               </p>
               <div className="flex gap-4 pt-4">
-                <button
-                  onClick={() => {
-                    const catalogSection = document.getElementById("catalog");
-                    if (catalogSection) {
-                      catalogSection.scrollIntoView({ behavior: "smooth" });
-                    }
-                  }}
+                <a
+                  href="#catalog"
                   className="bg-[var(--color-primary-blue)] text-white px-8 py-3 rounded-lg font-semibold hover:bg-[var(--color-primary-green)] hover:transition-colors"
                 >
                   Explore Catalog
-                </button>
+                </a>
               </div>
             </div>
 
@@ -75,8 +65,8 @@ export default function Home() {
           <ItemCard />
         </section>
       </main>
-      
-      <footer/>
+
+      <footer />
     </div>
   );
 }
